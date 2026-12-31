@@ -22,7 +22,7 @@ To include it, just add the `tapestry-upload` dependency to the pom of your appl
 <dependency>
     <groupId>org.apache.tapestry</groupId>
     <artifactId>tapestry-upload</artifactId>
-    <version>{javadoc-version}</version>
+    <version>{tapestry-version}</version>
 </dependency>
 ----
 

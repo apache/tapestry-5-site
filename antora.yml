@@ -7,6 +7,6 @@ nav:
 - modules/faq/nav.adoc
 asciidoc:
   attributes:
-    javadoc-version: current
-    tapestry-version: 5.9.1
+    javadoc-version: 5.9.2
+    tapestry-version: 5.9.2
     tapestry-namespace: http://tapestry.apache.org/schema/tapestry_5_4.xsd

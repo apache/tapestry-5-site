@@ -30,7 +30,7 @@ The following exemple is for Maven users.
 <dependency>
   <groupId>org.apache.tapestry</groupId>
   <artifactId>tapestry-spring</artifactId>
-  <version>{javadoc-version}</version>
+  <version>{tapestry-version}</version>
 </dependency>
 ----
 
@@ -115,7 +115,7 @@ public UserDAOImpl(@Inject MyService myService)
 == Configuring Spring with Tapestry Symbols
 
 This is accomplished by a `BeanFactoryPostProcessors` that resolves the values of `placeholders` from symbol values.
-In the following example the value of the Bean's property `productionMode` is the value of the Tapestry's  symbol [tapestry.production-mode|http://tapestry.apache.org/current/apidocs/org/apache/tapestry5/SymbolConstants.html#PRODUCTION_MODE]
+In the following example the value of the Bean's property `productionMode` is the value of the Tapestry's  symbol [tapestry.production-mode|https://tapestry.apache.org/docs/{javadoc-version}/apidocs/org/apache/tapestry5/SymbolConstants.html#PRODUCTION_MODE]
 
 [source,java]
 ----
