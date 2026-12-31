@@ -3,7 +3,7 @@
 == Breaking Changes
 The following changes have been made in Tapestry 5.2 that are likely to result in unexpected behavior if your application relies on the changed functionality.
 Please review this list carefully before upgrading from 5.1 to 5.2.
-Also check the http://tapestry.apache.org/current/apidocs/deprecated-list.html[Deprecated API List] for non-breaking changes.
+Also check the https://tapestry.apache.org/docs/{javadoc-version}/apidocs/deprecated-list.html[Deprecated API List] for non-breaking changes.
 
 * Page classes with instance variables that are not thread safe must be created in a method rather than declared as an instance variable.
 For example, creating an instance variable `private final DateFormat format = DateFormat.getDateInstance(DateFormat.MEDIUM, locale);` in a page and using it will cause problems because `DateFormat` is not thread safe. Instead, you must create the `DateFormat` in a method. See <<_pages_no_longer_pooled,Tapestry 5.2.0 Release Notes>> (below) for details.
