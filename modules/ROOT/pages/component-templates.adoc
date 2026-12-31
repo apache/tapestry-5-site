@@ -409,7 +409,7 @@ Placing an attribute in the Tapestry namespace is useful when the attribute is n
 An invisibly-instrumented component must still have a type, identified in one of two ways:
 
 * via the `t:type` attribute in the containing template, as in the above example, or
-* within the containing component's Java class using the javadoc:org.apache.tapestry5.Component[label=@Component] annotation (and using the `t:id` attribute on the element in the template). The Component annotation is attached to a field; the type of the component is determined by either the type of the field or the type attribute of the Component annotation.
+* within the containing component's Java class using the javadoc:org.apache.tapestry5.annotations.Component[label=@Component] annotation (and using the `t:id` attribute on the element in the template). The Component annotation is attached to a field; the type of the component is determined by either the type of the field or the type attribute of the Component annotation.
 
 In _most_ cases, it is merely an aesthetic choice whether to use invisible instrumentation in your templates.
 However, in a very few cases the behavior of the component is influenced by your choice.
