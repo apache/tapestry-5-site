@@ -4,7 +4,7 @@ With Tapestry's javadoc:org.apache.tapestry5.corelib.components.If[] component y
 In order to distinguish multiple cases, you'd have to write complex nested if/else constructs in your page template and have a checker method for each test inside your page class.
 
 In cases where you have to distinguish multiple cases, the javadoc:org.apache.tapestry5.corelib.components.Delegate[] component comes in.
-It delegates rendering to some other component, for example a javadoc:org.apache.tapestry5.corelib.components.Block[].
+It delegates rendering to some other component, for example a javadoc:org.apache.tapestry5.Block[].
 For each case you have, you basically wrap the content inside a `Block` that doesn't get rendered by default.
 You then place a `Delegate` component on your page and point it to a method inside your page class that will decide which of your ``Block``s should be rendered.
 

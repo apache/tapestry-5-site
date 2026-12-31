@@ -50,7 +50,7 @@ Here we're defining a service using the module's `bind()` method.
 
 Every service in the IoC container must have a unique id, that's why we used the `withId()` method; if we hadn't, the default service id would have been "SomeServiceType" which is a likely conflict with the very service we're trying to override.
 
-We can inject our overriding implementation of `SomeServiceType` using the special javadoc:org.apache.tapestry5.annotations.Local[label="@Local"] annotation, which indicates that a service within the same module only should be injected (that is, services of the indicated type in other modules are ignored).
+We can inject our overriding implementation of `SomeServiceType` using the special javadoc:org.apache.tapestry5.ioc.annotations.Local[label="@Local"] annotation, which indicates that a service within the same module only should be injected (that is, services of the indicated type in other modules are ignored).
 Without `@Local`, there would be a problem because the override parameter would need to be resolved using the `MasterObjectProvider` and, ultimately, the `ServiceOverride` service; this would cause Tapestry to throw an exception indicating that `ServiceOverride` depends on itself.
 We defuse that situation by using `@Local`, which prevents the `MasterObjectProvider` service from being used to resolve the override parameter.
 
