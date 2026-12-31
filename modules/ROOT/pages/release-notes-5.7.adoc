@@ -124,7 +124,7 @@ public static void provideCoercions(MappedConfiguration<CoercionTuple.Key, Coerc
 
 * issue:2661[] - Allow options to be passed to javadoc:org.apache.tapestry5.internal.webresources.GoogleClosureMinimizer[]
 * issue:2660[] - Empty string and `null` namespaces should be treated as the same in Element
-* issue:2659[] - Direct instantiation of javadoc:org.apache.tapestry5.services.pageload.ComponentResourceSelector[] should be replaced with delegation to javadoc:ComponentRequestSelectorAnalyzer.ComponentRequestSelectorAnalyzer[]
+* issue:2659[] - Direct instantiation of javadoc:org.apache.tapestry5.services.pageload.ComponentResourceSelector[] should be replaced with delegation to javadoc:org.apache.tapestry5.services.pageload.ComponentRequestSelectorAnalyzer[]
 * issue:2658[] - Tuple should implement `hashCode()` based on its values
 * issue:2656[] - Disabling strict CSS URL rewriting still throws exceptions for non-existing files
 * issue:2636[] - Non-unique advice IDs silently override each other in random order on application startup

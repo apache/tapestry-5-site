@@ -197,7 +197,7 @@ NOTE: By default, Tapestry sets a max age of 60 (seconds) on modules, so you won
 This is configurable and you may want a much higher value in production. If you are rapidly iterating on the source of a module, you may need to force the browser to reload after clearing local cache.
 Chrome has an option to disable the client-side cache when its developer tools are open.
 
-With JavaScript aggregation, the module can be included in the single virtual JavaScript library that represents a javadoc:org.apache.tapestry5.services.javascript.JavaScript[] stack.
+With JavaScript aggregation, the module can be included in the single virtual JavaScript library that represents a javadoc:org.apache.tapestry5.services.javascript.JavaScriptStack[] stack.
 This significantly cuts down on both the number of requests from the client to the server, and the overall number of bytes transferred.
 
 Adding a module to the stack is not the same as `require`-ing it. In fact, you must still use `JavaScriptSupport.require()` regardless.

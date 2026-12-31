@@ -159,7 +159,7 @@ None of this has been implemented yet, and can readily be accomplished inside th
 ====
 
 == Ordering of Decorators
-In cases where multiple decorators will apply to a single service, you can control the order in which decorators are applied using an additional annotation: javadoc:org.apache.tapestry5.annotations.Order[label=@Order].
+In cases where multiple decorators will apply to a single service, you can control the order in which decorators are applied using an additional annotation: javadoc:org.apache.tapestry5.ioc.annotations.Order[label=@Order].
 
 This annotation allows any number of xref:ordering-by-constraints.adoc[ordering constraints] to be specified for the decorator, to order it relative to any other decorators.
 
@@ -221,7 +221,7 @@ public static <T> T byMarkerAnnotation(Class<T> serviceInterface, T delegate,
 
 The decorator above is applied to any service that is marked by the `@Blue` annotation.
 
-By default, javadoc:org.apache.tapestry5.annotations.Decorate[label=@Decorate] annotation applies the decorator to any service matched by the javadoc:org.apache.tapestry5.annotations.Match[label=@Match] or marker annotations.
+By default, javadoc:org.apache.tapestry5.ioc.annotations.Decorate[label=@Decorate] annotation applies the decorator to any service matched by the javadoc:org.apache.tapestry5.ioc.annotations.Match[label=@Match] or marker annotations.
 You can limit the matching to a single service interface, as shown in the following example.
 
 [source,java]
