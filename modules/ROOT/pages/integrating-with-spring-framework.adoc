@@ -115,7 +115,7 @@ public UserDAOImpl(@Inject MyService myService)
 == Configuring Spring with Tapestry Symbols
 
 This is accomplished by a `BeanFactoryPostProcessors` that resolves the values of `placeholders` from symbol values.
-In the following example the value of the Bean's property `productionMode` is the value of the Tapestry's  symbol [tapestry.production-mode|https://tapestry.apache.org/docs/{javadoc-version}/apidocs/org/apache/tapestry5/SymbolConstants.html#PRODUCTION_MODE]
+In the following example the value of the Bean's property `productionMode` is the value of the Tapestry's  symbol javadoc:org.apache.tapestry5.SymbolConstants#PRODUCTION_MODE[label=tapestry.production-mode]
 
 [source,java]
 ----
