@@ -178,7 +178,7 @@ javadoc:org.apache.tapestry5.corelib.components.Any[]::
 Renders an arbitrary element including informal parameters.
 
 javadoc:org.apache.tapestry5.corelib.components.RenderObject[]::
-Renders out an object using the javadoc:org.apache.tapestry5.service.ObjectRenderer[] service. Used primarily on the ExceptionReport page.
+Renders out an object using the javadoc:org.apache.tapestry5.services.ObjectRenderer[] service. Used primarily on the ExceptionReport page.
 
 javadoc:org.apache.tapestry5.corelib.components.Trigger[]::
 Triggers an arbitrary event during rendering.
@@ -256,7 +256,7 @@ Base class for javadoc:org.apache.tapestry5.corelib.components.If[] and javadoc:
 Will render its body or the block from its else parameter.
 If it renders anything and it has an element name, then it renders the element and its informal parameters.
 
-javadoc:org.apache.tapestry5.corelib.base.AbstractFields[]::
+javadoc:org.apache.tapestry5.corelib.base.AbstractField[]::
 Provides initialization of the `clientId` and `elementName` properties.
 In addition, adds the javadoc:org.apache.tapestry5.corelib.mixins.RenderInformals[], javadoc:org.apache.tapestry5.corelib.mixins.RenderDisabled[] and javadoc:org.apache.tapestry5.corelib.mixins.DiscardBody[] mixins.
 

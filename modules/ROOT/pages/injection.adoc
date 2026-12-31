@@ -70,7 +70,7 @@ org.apache.tapestry5.ioc.Messages:: The component message catalog for the compon
 === Asset Injection
 Main Article: xref:assets.adoc[]
 
-When the javadoc:org.apache.tapestry.Path[label=@Path] annotation is also present, then the injected value (relative to the component) will be a localized asset.
+When the javadoc:org.apache.tapestry5.annotations.Path[label=@Path] annotation is also present, then the injected value (relative to the component) will be a localized asset.
 
 [source,java]
 ----
