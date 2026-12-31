@@ -115,7 +115,7 @@ The javadoc:org.apache.tapestry5.ioc.annotations.Order[label=@Order] annotation 
 == Annotation driven advisors
 Added in 5.2 +
 Starting from version 5.2, Tapestry supports annotation-driven advise methods.
-If the javadoc:org.apache.tapestry5.annotations.Advise[label=@Advise] annotation is present, the advise method can be arbitrary named, as shown in the following example.
+If the javadoc:org.apache.tapestry5.ioc.annotations.Advise[label=@Advise] annotation is present, the advise method can be arbitrary named, as shown in the following example.
 
 [source,java]
 ----

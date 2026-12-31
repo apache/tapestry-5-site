@@ -226,7 +226,7 @@ For example: `validate:required,minLength=5` would presumably enforce that a fie
 The `translate:` binding prefix is also related to input validation.
 It is the name of a configured javadoc:org.apache.tapestry5.Translator[], responsible for converting between server-side and client-side representations of data (for instance, between client-side strings and server-side numeric values).
 
-The list of available translators is configured by the javadoc:org.apache.tapestry5.TranslatorSource[] service.
+The list of available translators is configured by the javadoc:org.apache.tapestry5.services.TranslatorSource[] service.
 
 === `asset:` Bindings
 Main Article: xref:assets.adoc[]

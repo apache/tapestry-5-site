@@ -37,7 +37,7 @@ image:Exception_Ajax.png[]
 == Detailed Exception Report Files
 In addition, Tapestry will write a text file for the exception with a similar level of detail.
 The default location for the detailed exception report files is a relative directory `build/exceptions`.
-You can xref:configuration.adoc[configure] the location by setting javadoc:org.apache.tapestry5.SymbolConstants.EXCEPTION_REPORTS_DIR[].
+You can xref:configuration.adoc[configure] the location by setting javadoc:org.apache.tapestry5.SymbolConstants#EXCEPTION_REPORTS_DIR[].
 
 If you want to turn off the writing of detailed exception reports files to the file system, you can add the following to your application module (usually `AppModule.java`):
 
