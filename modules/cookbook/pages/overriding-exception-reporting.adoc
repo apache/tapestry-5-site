@@ -203,7 +203,7 @@ Tapestry has a pipeline for resolving injected dependencies; the javadoc:org.apa
 Contributions to it are used to override an existing service, when the injection is exclusively by type.
 
 Here we inject the `AppRequestExceptionHandler` service and contribute it as the override for type `RequestExceptionHandler`.
-The javadoc:org.apache.tapestry5.annotations.Local[label=@Local] annotation is used to select the javadoc:org.apache.tapestry5.services.RequestHandler[] service defined by this module, `AppModule`.
+The javadoc:org.apache.tapestry5.ioc.annotations.Local[label=@Local] annotation is used to select the javadoc:org.apache.tapestry5.services.RequestHandler[] service defined by this module, `AppModule`.
 Once contributed into `ServiceOverride`, it becomes the default service injected throughout the Registry.
 
 This finally brings us to the point where we can see the result:

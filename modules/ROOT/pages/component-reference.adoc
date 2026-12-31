@@ -83,10 +83,10 @@ Used to record a page property as a value into the form.
 javadoc:org.apache.tapestry5.corelib.components.Label[]::
 Generates a label element for a particular field.
 
-javadoc:org.apache.tapestry5.corelib.components.KaptchaField[]::
+javadoc:org.apache.tapestry5.kaptcha.components.KaptchaField[]::
 Part of a Captcha based authentication scheme; a KaptchaField is paired with a KaptchaImage to ensure that the user has provided the correct value.
 
-javadoc:org.apache.tapestry5.corelib.components.KaptchaImage[]::
+javadoc:org.apache.tapestry5.kaptcha.components.KaptchaImage[]::
 Part of a Captcha based authentication scheme; a KaptchaImage generates a new text image whenever it renders and can provide the previously rendred text subsequently (it is stored persistently in the session).
 
 javadoc:org.apache.tapestry5.corelib.components.Palette[]::
@@ -199,7 +199,7 @@ javadoc:org.apache.tapestry5.corelib.components.Doctype[]::
 Overrides the DOCTYPE of the rendered document (via Document.dtd(String, String, String) which can be useful when different component templates that render to the same document disagree about what the correct DOCTYPE is.
 
 javadoc:org.apache.tapestry5.corelib.components.RenderObject[]::
-Renders out an object using the javadoc:org.apache.tapestry5.service.ObjectRenderer[] service. Used primarily on the ExceptionReport page.
+Renders out an object using the javadoc:org.apache.tapestry5.services.ObjectRenderer[] service. Used primarily on the ExceptionReport page.
 
 javadoc:org.apache.tapestry5.corelib.components.Trigger[]::
 Triggers an arbitrary event during rendering.
@@ -291,7 +291,7 @@ Base class for javadoc:org.apache.tapestry5.corelib.components.If[] and javadoc:
 Will render its body or the block from its else parameter.
 If it renders anything and it has an element name, then it renders the element and its informal parameters.
 
-javadoc:org.apache.tapestry5.corelib.base.AbstractFields[]::
+javadoc:org.apache.tapestry5.corelib.base.AbstractField[]::
 Provides initialization of the `clientId` and `elementName` properties.
 In addition, adds the javadoc:org.apache.tapestry5.corelib.mixins.RenderInformals[], javadoc:org.apache.tapestry5.corelib.mixins.RenderDisabled[] and javadoc:org.apache.tapestry5.corelib.mixins.DiscardBody[] mixins.
 
