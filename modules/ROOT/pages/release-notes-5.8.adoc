@@ -65,7 +65,7 @@ As Yahoo doesn't develop the Compressor further, a better testing environment wa
 * issue:2730[] - javadoc:org.apache.tapestry5.CookieBuilder[] now accepts `java.time.Duration` for its `maxAge`-related operation.
 Also, a xref:type-coercion.adoc[Type Coercion] for `TimeInterval --> Duration` was added, so `Duration` is usable for javadoc:org.apache.tapestry5.SymbolConstants#COOKIE_MAX_AGE[].
 * issue:2735[] - New method `void setNonPersistentLocaleFromRequest(Request request)` added to javadoc:org.apache.tapestry5.services.LocalizationSetter[] to expose all of the locale handling through the service.
-* issue:2739[] - Remnants from Java 5->6 transitions removed: javadoc:org.apache.tapestry5.ioc.internal.util.JDKUtils[version=5.8.2] and javadoc:org.apache.tapestry5.ioc.internal.util.DummyLock[version=5.8.2].
+* issue:2739[] - Remnants from Java 5->6 transitions removed: javadoc:org.apache.tapestry5.ioc.internal.util.JDKUtils[version=5.7.3] and javadoc:org.apache.tapestry5.ioc.internal.util.DummyLock[version=5.7.3].
 * issue:2730[] - Misspelt internally used id in `org.apache.tapestry5.modules` fixed (`ComnpressedModules` -> `CompressedModules`)
 
 === Improvements Made
@@ -76,7 +76,7 @@ Also, a xref:type-coercion.adoc[Type Coercion] for `TimeInterval --> Duration` w
 * issue:2744[] - Selenium 3.141 can't seem to start FF 102+
 * issue:2743[] - `PerThreadValue<T>` should provide more convenience methods
 * issue:2742[] - Smarter page cache invalidation
-* issue:2739[] - Remove javadoc:org.apache.tapestry5.ioc.internal.util.JDKUtils[version=5.8.2] and javadoc:org.apache.tapestry5.ioc.internal.util.DummyLock[version=5.8.2]
+* issue:2739[] - Remove javadoc:org.apache.tapestry5.ioc.internal.util.JDKUtils[version=5.7.3] and javadoc:org.apache.tapestry5.ioc.internal.util.DummyLock[version=5.7.3]
 * issue:2737[] - Add FontAwesomeIcon to xref:component-reference.adoc[] page
 * issue:2736[] - javadoc:org.apache.tapestry5.CookieBuilder[] `maxAge` should support `java.time.Duration`
 * issue:2735[] - javadoc:org.apache.tapestry5.services.LocalizationSetter[] should add "void setLocaleFromRequest(Request)"
