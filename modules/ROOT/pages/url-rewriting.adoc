@@ -11,7 +11,7 @@ It wraps a `Request`, delegating all methods except `getPath()` and `getServerNa
 More request wrappers may be added in the future on demand.
 
 == Configuration
-Tapestry's URL rewriting support is configured by Tapestry-IoC through contribution of a javadoc:org.apache.tapestry5.urlrewriter.URLRewriterRule[] to the javadoc:org.apache.tapestry5.servicesURLRewriter[] service.
+Tapestry's URL rewriting support is configured by Tapestry-IoC through contribution of a javadoc:org.apache.tapestry5.urlrewriter.URLRewriterRule[] to the javadoc:org.apache.tapestry5.services.URLRewriter[] service.
 The following example is part of the Tapestry's tests.
 
 == Simple example of rule chaining

@@ -21,7 +21,7 @@ registry.performRegistryStartup();
 
 You may invoke `add()` as many times as you wish, or pass as many module classes as you wish.
 
-Using this approach, you will form a Registry containing the built-in services from the javadoc:org.apache.tapestry5.ioc.services.TapestryIoCModule[], plus the modules you explicitly list.
+Using this approach, you will form a Registry containing the built-in services from the javadoc:org.apache.tapestry5.ioc.services.TapestryIOCModule[], plus the modules you explicitly list.
 
 The call to `performRegistryStartup()` is necessary to ensure that any services marked with the javadoc:org.apache.tapestry5.ioc.annotations.EagerLoad[label=@EagerLoad] annotation are, in fact, loaded.
 

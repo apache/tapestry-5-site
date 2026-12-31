@@ -71,7 +71,7 @@ It should not be in the pages or components package, but instead be in another p
 On occasion, you may need to know when invalidations occur, to clear your own cache.
 For example, if you have a binding that creates new classes, the way javadoc:org.apache.tapestry5.services.PropertyConduitSource[] does, you need to discard any cached classes or instances when a change is detected in component classes.
 
-You do this by registering a listener with the correct javadoc:org.apache.tapestry5.internal.event.InvalidationEventHub[] service.
+You do this by registering a listener with the correct javadoc:org.apache.tapestry5.services.InvalidationEventHub[] service.
 
 For example, your service may be in the business of creating new classes based on component classes, and keep a cache of those classes:
 
@@ -105,7 +105,7 @@ This is the intent of service builder methods; to do more than just injecting de
 
 == Checking For Updates
 The built-in InvalidationEventHub services provide notifications of changes to component classes, to component templates, and to component message catalogs.
-If you wish to check some other resources (for example, files in a directory of the file system or rows in a database table), you should register as an javadoc:org.apache.tapestry5.internal.events.UpdateListener[] with the javadoc:org.apache.tapestry5.internal.services.UpdateListenerHub[] service.
+If you wish to check some other resources (for example, files in a directory of the file system or rows in a database table), you should register as an javadoc:org.apache.tapestry5.services.UpdateListener[] with the javadoc:org.apache.tapestry5.services.UpdateListenerHub[] service.
 
 Periodically (the frequency is configurable), `UpdateListener`s are notified that they should check for updates.
 Typically, `UpdateListener`s are also `InvalidationEventHub`s (or provide `InvalidationEventHub`s), so that other interested parties can be alerted when underlying data changes.
