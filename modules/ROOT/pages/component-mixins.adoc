@@ -43,7 +43,7 @@ This is a comma-separated list of mixin names.
 Alternately, when the javadoc:org.apache.tapestry5.annotations.Component[label=@Component] annotation is used to define the component type, you may specify the mixins in two ways:
 
 * The javadoc:org.apache.tapestry5.annotations.Mixins[label=@Mixins] annotation allows a list of mixin names to be specified.
-* The javadoc:org.apache.tapestyr5.annotations.MixinClasses[label=@MixinClasses] annotation allows a set of mixin classes to be specified directly.
+* The javadoc:org.apache.tapestry5.annotations.MixinClasses[label=@MixinClasses] annotation allows a set of mixin classes to be specified directly.
 
 The former is often less verbose, and allows core mixins to be overridden with application-specific mixins.
 The later format is more specific and more refactor-safe (renaming a mixin class will rename the entry in the MixinClasses annotation as well).
@@ -188,7 +188,7 @@ private FieldTranslator translator;
 ----
 
 In some cases, a mixin will be used on different components using different names for a similar parameter type.
-For instance, javadoc:org.apache.tapesytr5.corelib.components.BeanEditor[] has an `object` parameter; most form fields have a `value` parameter, and javadoc:org.apache.tapestry5.corelib.components.Grid[] has a `source` parameter.
+For instance, javadoc:org.apache.tapestry5.corelib.components.BeanEditor[] has an `object` parameter; most form fields have a `value` parameter, and javadoc:org.apache.tapestry5.corelib.components.Grid[] has a `source` parameter.
 These parameters have different names, but each is the `principle` parameter on which the components are acting.
 A mixin useable by all three components can specify multiple potential parameter values to bind.
 The first value that matches a declared parameter of the associated component will be used:
@@ -204,7 +204,7 @@ public class MyMixin
 }
 ----
 
-`MyMixin` can be used on a textfield (`principalObject` is bound to `value`), on javadoc:org.apache.tapesytr5.corelib.components.BeanEditor[] or javadoc:org.apache.tapesytr5.corelib.components.BeanDisplay[] (`principalObject` is bound to `object`), or on javadoc:org.apache.tapesytr5.corelib.components.Grid[] or javadoc:org.apache.tapesytr5.corelib.components.Loop[] (`principalObject` is bound to `source`).
+`MyMixin` can be used on a textfield (`principalObject` is bound to `value`), on javadoc:org.apache.tapestry5.corelib.components.BeanEditor[] or javadoc:org.apache.tapestry5.corelib.components.BeanDisplay[] (`principalObject` is bound to `object`), or on javadoc:org.apache.tapestry5.corelib.components.Grid[] or javadoc:org.apache.tapestry5.corelib.components.Loop[] (`principalObject` is bound to `source`).
 
 === Render Phase Ordering
 

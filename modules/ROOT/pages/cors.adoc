@@ -28,7 +28,7 @@ Defines whether the CORS (Cross-Origing Resource Sharing) support should be enab
 Default value is `false`.
 If you set this to true,you should also set at least javadoc:org.apache.tapestry5.SymbolConstants#CORS_ALLOWED_ORIGINS[] too.
 
-tapestry.cors-allowed-origins | javadoc:org.apache.tapestry5.SymbolContants#CORS_ALLOWED_ORIGINS[]::
+tapestry.cors-allowed-origins | javadoc:org.apache.tapestry5.SymbolConstants#CORS_ALLOWED_ORIGINS[]::
 Since 5.8.2 +
 Comma-delimited of origins allowed for CORS.
 The special value `*` means allowing all origins.
@@ -47,7 +47,7 @@ Value to be used in the `Access-Control-Allow-Methods` in CORS preflight request
 This is used by the default implementation of `CorsHandlerHelper.configureMethods(HttpServletResponse)`.
 Default value is `"GET,HEAD,PUT,PATCH,POST,DELETE"`.
 
-tapestry.cors-allowed-headers | javadoc:org.apache.tapestry5.SymbolContants#CORS_ALLOWED_HEADERS[]::
+tapestry.cors-allowed-headers | javadoc:org.apache.tapestry5.SymbolConstants#CORS_ALLOWED_HEADERS[]::
 Since 5.8.2 +
 Value to be used in the `Access-Control-Allow-Headers` in CORS preflight request responses.
 This is used by the default implementation of `CorsHandlerHelper.configureAllowedHeaders(HttpServletResponse)`, which only sets the header if the value isn't empty.
