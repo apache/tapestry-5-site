@@ -25,13 +25,13 @@ Upgrading to 5.9 from an earlier release?
 Start with the xref:userguide::jakarta-ee-migration.adoc[Jakarta EE migration guide].
 
 == Javadoc
-* https://tapestry.apache.org/docs/5.9.2/apidocs/[5.9.2] (current release)
-* https://tapestry.apache.org/docs/5.8.7/apidocs/[5.8.7]
-* https://tapestry.apache.org/docs/5.7.3/apidocs/[5.7.3]
-* https://tapestry.apache.org/docs/5.6.3/apidocs/[5.6.3]
-* https://tapestry.apache.org/docs/5.5.0/apidocs/[5.5.0]
-* https://tapestry.apache.org/docs/5.4.5/apidocs/[5.4.5]
-* https://tapestry.apache.org/docs/5.3.7/apidocs/[5.3.7]
+* link:/docs/{tapestry-version}/apidocs/[{tapestry-version}] (current release)
+* link:/docs/5.8.7/apidocs/[5.8.7]
+* link:/docs/5.7.3/apidocs/[5.7.3]
+* link:/docs/5.6.3/apidocs/[5.6.3]
+* link:/docs/5.5.0/apidocs/[5.5.0]
+* link:/docs/5.4.5/apidocs/[5.4.5]
+* link:/docs/5.3.7/apidocs/[5.3.7]
 
 Only the latest patch release of each minor version is listed; links to other releases redirect to it.
 
