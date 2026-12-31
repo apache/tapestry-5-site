@@ -38,7 +38,7 @@ The highlights are the support for Java 21 bytecode, and improvement and a fix i
 * issue:2762[] - New symbol for defining the path to the component dependencies file
 
 === Bugs Fixed
-* issue:2759[] - javadoc:org.apache.tapestry5.json.JSONObect[] #getLongOrDefault wrong defaultValue type
+* issue:2759[] - javadoc:org.apache.tapestry5.json.JSONObject[] #getLongOrDefault wrong defaultValue type
 
 
 == Tapestry 5.8.3

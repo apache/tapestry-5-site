@@ -201,7 +201,7 @@ WARNING: Deprecated in 5.4 with no replacement. The stylesheet is now associated
 tapestry.enable-html5-support | javadoc:org.apache.tapestry5.SymbolConstants#ENABLE_HTML5_SUPPORT[]::
 Since 5.4.0 +
 If `true`, then certain HTML5 features are invoked by built-in Tapestry components.
-Mostly this controls whether the javadoc:org.apache.tapesty5.corelib.components.TextField[] component will emit HTML5 `type` attributes automatically when certain validators are used.
+Mostly this controls whether the javadoc:org.apache.tapestry5.corelib.components.TextField[] component will emit HTML5 `type` attributes automatically when certain validators are used.
 See xref:forms-and-validation.adoc[] for details.
 The default is `false`.
 
